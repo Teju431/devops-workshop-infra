@@ -111,3 +111,7 @@ variable "tags" {
   default     = {}
   nullable    = false
 }
+
+variable "instance_name"{
+  type =string
+}
